@@ -3,24 +3,46 @@ Welcome to the Dolphin-Script wiki!
 # Introduction
 Dolphin-Script is a program which allows you to easily create automation scripts to carry out repetitive actions.
 
+# Script Event Contents
+1. [Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-events)  
+-1.1 [Time Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#time-pause-events)  
+--1.1.1 [Fixed Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#fixed-pause)  
+--1.1.2 [Random Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#random-pause)  
+-1.2 [Colour Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#colour-pause-events)  
+--1.2.1 [Pause While Colour Exists in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-screen)  
+--1.2.2 [Pause While Colour Doesn't Exist in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-screen)  
+--1.2.3 [Pause While Colour Exists in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-a-specific-window)  
+--1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
+2. [Keyboard Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#keyboard-events)  
+3. [Mouse Move Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-events)
+4. [Mouse Move To Colour Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-events)
+5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-click-events)
+
 ## Usage
 The script you create will be made up of individual events which will be carried out in order from top to bottom of the event list.
 
-## Pause Events
-### Time Pauses
+# Pause Events
+## Time Pause Events
 Time pauses are used to create a delay between actions in the script.  
-In the image below we have a pause after each mouse move event for 1 second each.
-
+In the image below we have a pause after each mouse move event for 1 second each.  
 [![Pause Event Example](https://i.gyazo.com/e45d5d08e85790d1629ef6600e243802.gif)](https://gyazo.com/e45d5d08e85790d1629ef6600e243802)
 
-#### Fixed Pause
+### Fixed Pause
 A fixed pause is one which will pause for an exact number of seconds before moving on.
 
-#### Random Pause
+### Random Pause
 A random pause is one which will pause for a random amount of time between the two bounds set. E.g. If the lower bound is 4 seconds and the upper bound is 7 seconds then the script will pause for a random time between 4 and 7 seconds before continuing.
 
-### Colour Pauses
+## Colour Pause Events
 Colour Pauses can be used to make the script wait until a certain colour exists (or doesn't exist) in an area before moving on with the rest of the script.
+
+### Pause While Colour Exists in an Area on Screen
+
+### Pause While Colour Doesn't Exist in an Area on Screen
+
+### Pause While Colour Exists in an Area on a Specific Window
+
+### Pause While Colour Doesn't Exist in an Area on a Specific Window
 
 #### Entire Screen Check
 This event will check the area on the screen which was registered and not on a specific window.
@@ -28,16 +50,34 @@ This event will check the area on the screen which was registered and not on a s
 #### Specific Window Check
 This event will check for a colour inside a specific area on a window.
 
-## Keyboard Events
-Keyboard events can be used to send keyboard input.
+# Keyboard Events
+Keyboard events can be used to send keyboard input.  
+[A List of Special Keys to use in the Keyboard Event can be found here.](https://msdn.microsoft.com/en-us/library/system.windows.forms.sendkeys.send(v=vs.110).aspx)
 
 [![Keyboard Event Example](https://i.gyazo.com/4a5f5aeea1e3aaaf1df36861313ca15f.gif)](https://gyazo.com/4a5f5aeea1e3aaaf1df36861313ca15f)
 
-## Mouse Move Events
+# Mouse Move Events
+
+#### Fixed Point Mouse Move
+In these events the mouse will be moved to an exact pixel location every time.
+
+#### Area Mouse Move
+In these events the mouse will be moved to a random point inside the registered area.  
+[![Area Mouse Move Example](https://i.gyazo.com/a578ab96933e309d7d2d6d4c68b1d292.gif)](https://gyazo.com/a578ab96933e309d7d2d6d4c68b1d292)
+
+#### Screen Mouse Move
+In these events the mouse will be moved to a point on the screen and will not a point on a specific window.
+
+#### Specific Window Mouse Move
+In these events the mouse will move to a point on a specific window, if the window is minimised then it will be un-minimised and brought to the front.
+
+# Mouse Move To Colour Events
 
 
-## Mouse Move Colour Events
+# Mouse Click Events
+## Normal Clicks
 
+## Mouse Button Hold
 
-## Mouse Click Events
+## Mouse Button Release
 
