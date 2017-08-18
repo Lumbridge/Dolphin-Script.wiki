@@ -87,6 +87,8 @@ In these events the mouse will be moved to a random point inside the registered 
 ## Mouse Move to Fixed Point on Window
 ## Mouse Move to Random Point in Area on Window
 ## Mouse Speed
+The mouse speed setting can be changed on the mouse move event tab. Mouse speed can be changed via the TrackBar or the mouse speed number spinner (shown in the image below).
+[![Mouse Speed Controls](https://i.gyazo.com/545c075a450a93a24c2b4e36efcef4bd.png)](https://gyazo.com/545c075a450a93a24c2b4e36efcef4bd)
 
 # Mouse Move to Colour Events
 ## Mouse Move to Colour in Area on Screen
