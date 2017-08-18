@@ -6,13 +6,13 @@ Dolphin-Script is a program which allows you to easily create automation scripts
 # Script Event Contents
 1. [Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-events)  
 1.1 [Time Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#time-pause-events)  
--1.1.1 [Fixed Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#fixed-pause)  
--1.1.2 [Random Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#random-pause)  
+--1.1.1 [Fixed Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#fixed-pause)  
+--1.1.2 [Random Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#random-pause)  
 1.2 [Colour Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#colour-pause-events)  
--1.2.1 [Pause While Colour Exists in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-screen)  
--1.2.2 [Pause While Colour Doesn't Exist in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-screen)  
--1.2.3 [Pause While Colour Exists in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-a-specific-window)  
--1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
+--1.2.1 [Pause While Colour Exists in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-screen)  
+--1.2.2 [Pause While Colour Doesn't Exist in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-screen)  
+--1.2.3 [Pause While Colour Exists in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-a-specific-window)  
+--1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
 2. [Keyboard Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#keyboard-events)  
 3. [Mouse Move Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-events)  
 3.1 [Mouse Move to Fixed Point](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point)  
@@ -25,18 +25,18 @@ Dolphin-Script is a program which allows you to easily create automation scripts
 4.2 [Mouse Move to Colour in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-in-area-on-window)  
 4.3 [Mouse Move to Multiple Colours in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-multiple-colours-in-area-on-window)
 5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-click-events)  
-5.1 [Normal Mouse Click Events]()  
--5.1.1 [Left Mouse Click]()  
--5.1.2 [Middle Mouse Click]()  
--5.1.3 [Right Mouse Click]()  
-5.2 [Hold Mouse Button Events]()  
--5.2.1 [Hold Left Mouse Button]()  
--5.2.2 [Hold Middle Mouse Button]()  
--5.2.3 [Hold Right Mouse Button]()  
-5.3 [Release Mouse Button Events]()  
--5.3.1 [Release Left Mouse Button]()  
--5.3.2 [Release Middle Mouse Button]()  
--5.3.3 [Release Right Mouse Button]()  
+5.1 [Normal Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#normal-mouse-click-events)  
+--5.1.1 [Left Mouse Click](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#left-mouse-click)  
+--5.1.2 [Middle Mouse Click](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#middle-mouse-click)  
+--5.1.3 [Right Mouse Click](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#right-mouse-click)  
+5.2 [Hold Mouse Button Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#hold-mouse-button-events)  
+--5.2.1 [Hold Left Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#hold-left-mouse-button)  
+--5.2.2 [Hold Middle Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#hold-middle-mouse-button)  
+--5.2.3 [Hold Right Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#hold-right-mouse-button)  
+5.3 [Release Mouse Button Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#release-mouse-button-events)  
+--5.3.1 [Release Left Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#release-left-mouse-button)  
+--5.3.2 [Release Middle Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#release-middle-mouse-button)  
+--5.3.3 [Release Right Mouse Button](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#release-right-mouse-button)  
 
 # Basic Usage
 The script you create will be made up of individual events which will be carried out in order from top to bottom of the event list.
@@ -44,7 +44,8 @@ The script you create will be made up of individual events which will be carried
 # Pause Events
 ## Time Pause Events
 Time pauses are used to create a delay between actions in the script.  
-In the image below we have a pause after each mouse move event for 1 second each.  
+  
+In the image below we have a 1 second pause after each mouse move event.  
 [![Pause Event Example](https://i.gyazo.com/e45d5d08e85790d1629ef6600e243802.gif)](https://gyazo.com/e45d5d08e85790d1629ef6600e243802)
 
 ### Fixed Pause
@@ -100,9 +101,17 @@ In these events the mouse will be moved to a random point inside the registered 
 ## Mouse Move to Multiple Colours in Area on Window
 
 # Mouse Click Events
-## Normal Clicks
+## Normal Mouse Click Events
+### Left Mouse Click
+### Middle Mouse Click
+### Right Mouse Click
 
-## Mouse Button Hold
+## Hold Mouse Button Events
+### Hold Left Mouse Button
+### Hold Middle Mouse Button
+### Hold Right Mouse Button
 
-## Mouse Button Release
-
+## Release Mouse Button Events
+### Release Left Mouse Button
+### Release Middle Mouse Button
+### Release Right Mouse Button
