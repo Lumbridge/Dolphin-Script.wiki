@@ -85,9 +85,9 @@ The Mouse Speed setting will determine how fast the mouse will travel for all mo
 [![Mouse Speed Controls](https://i.gyazo.com/78c7ad6c35fbcdb3d11321557aad614d.png)](https://gyazo.com/78c7ad6c35fbcdb3d11321557aad614d)  
 
 # Mouse Move to Colour Events
-## Mouse Move to Colour in Area on Screen
-## Mouse Move to Colour in Area on Window
-## Mouse Move to Multiple Colours in Area on Window
+## Mouse Move to Colour in an Area on Screen
+## Mouse Move to Colour in an Area on a Window
+## Mouse Move to Multiple Colours in an Area on a Window
 
 # Mouse Click Events
 ## Normal Mouse Click Events
