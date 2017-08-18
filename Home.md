@@ -78,40 +78,42 @@ Keyboard events can be used to send keyboard input.
 [![Keyboard Event Example](https://i.gyazo.com/4a5f5aeea1e3aaaf1df36861313ca15f.gif)](https://gyazo.com/4a5f5aeea1e3aaaf1df36861313ca15f)
 
 # Mouse Move Events
-
 ## Mouse Move to Fixed Point
 In these events the mouse will be moved to an exact pixel location every time.
-
 ## Mouse Move to Random Point in Area
 In these events the mouse will be moved to a random point inside the registered area.  
 [![Area Mouse Move Example](https://i.gyazo.com/a578ab96933e309d7d2d6d4c68b1d292.gif)](https://gyazo.com/a578ab96933e309d7d2d6d4c68b1d292)
 
 ## Mouse Move to Fixed Point on Window
-
 ## Mouse Move to Random Point in Area on Window
-
 ## Mouse Speed
 
 # Mouse Move to Colour Events
-
 ## Mouse Move to Colour in Area on Screen
-
 ## Mouse Move to Colour in Area on Window
-
 ## Mouse Move to Multiple Colours in Area on Window
 
 # Mouse Click Events
 ## Normal Mouse Click Events
 ### Left Mouse Click
+This event will click the left mouse button then release it.
 ### Middle Mouse Click
+This event will click the middle mouse button then release it.
 ### Right Mouse Click
+This event will click the right mouse button then release it.
 
 ## Hold Mouse Button Events
 ### Hold Left Mouse Button
+This event will hold down the left mouse button until a release left mouse button event is used.
 ### Hold Middle Mouse Button
+This event will hold down the middle mouse button until a release middle mouse button event is used.
 ### Hold Right Mouse Button
+This event will hold down the right mouse button until a release right mouse button event is used.
 
 ## Release Mouse Button Events
 ### Release Left Mouse Button
+This event will release the left mouse button from being held down by a hold left mouse button event.
 ### Release Middle Mouse Button
+This event will release the middle mouse button from being held down by a hold middle mouse button event.
 ### Release Right Mouse Button
+This event will release the right mouse button from being held down by a hold right mouse button event.
