@@ -1,4 +1,3 @@
-# Mouse Move Events
 ## Mouse Move to Fixed Point
 This event will move the mouse cursor to a specified pixel.
 ## Mouse Move to Random Point in Area
