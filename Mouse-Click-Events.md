@@ -1,4 +1,3 @@
-# Mouse Click Events
 ## Normal Mouse Click Events
 ### Left Mouse Click
 This event will click the left mouse button then release it.
