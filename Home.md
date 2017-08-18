@@ -5,20 +5,25 @@ Dolphin-Script is a program which allows you to easily create automation scripts
 
 # Script Event Contents
 1. [Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-events)  
--1.1 [Time Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#time-pause-events)  
---1.1.1 [Fixed Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#fixed-pause)  
---1.1.2 [Random Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#random-pause)  
--1.2 [Colour Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#colour-pause-events)  
---1.2.1 [Pause While Colour Exists in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-screen)  
---1.2.2 [Pause While Colour Doesn't Exist in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-screen)  
---1.2.3 [Pause While Colour Exists in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-a-specific-window)  
---1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
+1.1 [Time Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#time-pause-events)  
+-1.1.1 [Fixed Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#fixed-pause)  
+-1.1.2 [Random Pause](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#random-pause)  
+1.2 [Colour Pause Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#colour-pause-events)  
+-1.2.1 [Pause While Colour Exists in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-screen)  
+-1.2.2 [Pause While Colour Doesn't Exist in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-screen)  
+-1.2.3 [Pause While Colour Exists in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-exists-in-an-area-on-a-specific-window)  
+-1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
 2. [Keyboard Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#keyboard-events)  
-3. [Mouse Move Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-events)
+3. [Mouse Move Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-events)  
+3.1 [Mouse Move To Fixed Point](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point)  
+3.2 [Mouse Move To Random Point in Area](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area)  
+3.3 [Mouse Move To Fixed Point on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point-on-window)  
+3.4 [Mouse Move To Random Point in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area-on-window)  
+3.5 [Mouse Speed](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-speed)  
 4. [Mouse Move To Colour Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-events)
 5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-click-events)
 
-## Usage
+# Basic Usage
 The script you create will be made up of individual events which will be carried out in order from top to bottom of the event list.
 
 # Pause Events
@@ -58,21 +63,20 @@ Keyboard events can be used to send keyboard input.
 
 # Mouse Move Events
 
-#### Fixed Point Mouse Move
+## Mouse Move To Fixed Point
 In these events the mouse will be moved to an exact pixel location every time.
 
-#### Area Mouse Move
+## Mouse Move To Random Point in Area
 In these events the mouse will be moved to a random point inside the registered area.  
 [![Area Mouse Move Example](https://i.gyazo.com/a578ab96933e309d7d2d6d4c68b1d292.gif)](https://gyazo.com/a578ab96933e309d7d2d6d4c68b1d292)
 
-#### Screen Mouse Move
-In these events the mouse will be moved to a point on the screen and will not a point on a specific window.
+## Mouse Move To Fixed Point on Window
 
-#### Specific Window Mouse Move
-In these events the mouse will move to a point on a specific window, if the window is minimised then it will be un-minimised and brought to the front.
+## Mouse Move To Random Point in Area on Window
+
+## Mouse Speed
 
 # Mouse Move To Colour Events
-
 
 # Mouse Click Events
 ## Normal Clicks
