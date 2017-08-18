@@ -49,7 +49,7 @@ In the image below we have a 1 second pause after each mouse move event.
 [![Pause Event Example](https://i.gyazo.com/e45d5d08e85790d1629ef6600e243802.gif)](https://gyazo.com/e45d5d08e85790d1629ef6600e243802)
 
 ### Fixed Pause
-A fixed pause is one which will pause for an exact number of seconds before moving on.
+A fixed pause is will pause the script for an exact number of seconds before continuing to the next event in the event list.
 
 ### Random Pause
 A random pause is one which will pause for a random amount of time between the two bounds set. E.g. If the lower bound is 4 seconds and the upper bound is 7 seconds then the script will pause for a random time between 4 and 7 seconds before continuing.
