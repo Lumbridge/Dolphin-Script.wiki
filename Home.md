@@ -15,13 +15,28 @@ Dolphin-Script is a program which allows you to easily create automation scripts
 -1.2.4 [Pause While Colour Doesn't Exist in an Area on a Specific Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#pause-while-colour-doesnt-exist-in-an-area-on-a-specific-window)  
 2. [Keyboard Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#keyboard-events)  
 3. [Mouse Move Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-events)  
-3.1 [Mouse Move To Fixed Point](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point)  
-3.2 [Mouse Move To Random Point in Area](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area)  
-3.3 [Mouse Move To Fixed Point on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point-on-window)  
-3.4 [Mouse Move To Random Point in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area-on-window)  
+3.1 [Mouse Move to Fixed Point](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point)  
+3.2 [Mouse Move to Random Point in Area](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area)  
+3.3 [Mouse Move to Fixed Point on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-fixed-point-on-window)  
+3.4 [Mouse Move to Random Point in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-random-point-in-area-on-window)  
 3.5 [Mouse Speed](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-speed)  
-4. [Mouse Move To Colour Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-events)
-5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-click-events)
+4. [Mouse Move to Colour Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-events)  
+4.1 [Mouse Move to Colour in Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-in-area-on-screen)  
+4.2 [Mouse Move to Colour in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-colour-in-area-on-window)  
+4.3 [Mouse Move to Multiple Colours in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-move-to-multiple-colours-in-area-on-window)
+5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/_edit#mouse-click-events)  
+5.1 [Normal Mouse Click Events]()  
+-5.1.1 [Left Mouse Click]()  
+-5.1.2 [Middle Mouse Click]()  
+-5.1.3 [Right Mouse Click]()  
+5.2 [Hold Mouse Button Events]()  
+-5.2.1 [Hold Left Mouse Button]()  
+-5.2.2 [Hold Middle Mouse Button]()  
+-5.2.3 [Hold Right Mouse Button]()  
+5.3 [Release Mouse Button Events]()  
+-5.3.1 [Release Left Mouse Button]()  
+-5.3.2 [Release Middle Mouse Button]()  
+-5.3.3 [Release Right Mouse Button]()  
 
 # Basic Usage
 The script you create will be made up of individual events which will be carried out in order from top to bottom of the event list.
@@ -63,20 +78,26 @@ Keyboard events can be used to send keyboard input.
 
 # Mouse Move Events
 
-## Mouse Move To Fixed Point
+## Mouse Move to Fixed Point
 In these events the mouse will be moved to an exact pixel location every time.
 
-## Mouse Move To Random Point in Area
+## Mouse Move to Random Point in Area
 In these events the mouse will be moved to a random point inside the registered area.  
 [![Area Mouse Move Example](https://i.gyazo.com/a578ab96933e309d7d2d6d4c68b1d292.gif)](https://gyazo.com/a578ab96933e309d7d2d6d4c68b1d292)
 
-## Mouse Move To Fixed Point on Window
+## Mouse Move to Fixed Point on Window
 
-## Mouse Move To Random Point in Area on Window
+## Mouse Move to Random Point in Area on Window
 
 ## Mouse Speed
 
-# Mouse Move To Colour Events
+# Mouse Move to Colour Events
+
+## Mouse Move to Colour in Area on Screen
+
+## Mouse Move to Colour in Area on Window
+
+## Mouse Move to Multiple Colours in Area on Window
 
 # Mouse Click Events
 ## Normal Clicks
