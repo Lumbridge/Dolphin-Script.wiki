@@ -1,4 +1,3 @@
-# Pause Events
 ## Time Pause Events
 Time pauses are used to create a delay between actions in the script, in the image below we have a 1 second pause after each mouse move event.  
 [![Pause Event Example](https://i.gyazo.com/e45d5d08e85790d1629ef6600e243802.gif)](https://gyazo.com/e45d5d08e85790d1629ef6600e243802)
