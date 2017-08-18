@@ -21,8 +21,8 @@ Dolphin-Script is a program which allows you to easily create automation scripts
 3.4 [Mouse Move to Random Point in Area on Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-random-point-in-area-on-window)  
 3.5 [Mouse Speed](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-speed)  
 4. [Mouse Move to Colour Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-colour-events)  
-4.1 [Mouse Move to Colour in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-colour-in-an-area-on-screen)  
-4.2 [Mouse Move to Colour in an Area on a Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-colour-in-an-area-on-a-window)  
+4.1 [Mouse Move to a Colour in an Area on Screen](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-a-colour-in-an-area-on-screen)  
+4.2 [Mouse Move to a Colour in an Area on a Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-a-colour-in-an-area-on-a-window)  
 4.3 [Mouse Move to Multiple Colours in an Area on a Window](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-move-to-multiple-colours-in-an-area-on-a-window)
 5. [Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#mouse-click-events)  
 5.1 [Normal Mouse Click Events](https://github.com/Lumbridge/Dolphin-Script/wiki/Home/#normal-mouse-click-events)  
@@ -85,8 +85,8 @@ The Mouse Speed setting will determine how fast the mouse will travel for all mo
 [![Mouse Speed Controls](https://i.gyazo.com/78c7ad6c35fbcdb3d11321557aad614d.png)](https://gyazo.com/78c7ad6c35fbcdb3d11321557aad614d)  
 
 # Mouse Move to Colour Events
-## Mouse Move to Colour in an Area on Screen
-## Mouse Move to Colour in an Area on a Window
+## Mouse Move to a Colour in an Area on Screen
+## Mouse Move to a Colour in an Area on a Window
 ## Mouse Move to Multiple Colours in an Area on a Window
 
 # Mouse Click Events
